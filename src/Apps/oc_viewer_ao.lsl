@@ -4,7 +4,7 @@ Copyright ©2026
 
 : Contributors :
 
-The Aurora Viewer contributors
+Emmeline de Vere
     *Dec 2026  -   Created script: bridge the collar's AO pause to the
                    viewer's standing-pose control.
 
