@@ -453,6 +453,7 @@ StopAnimation(string anim){
 
 StopAllAnimations(){
     if(g_lCurrentAnimations==[])return;
+    MessageAOs("on"); // restore the AO: the collar is no longer posing
     llStopAnimation(llList2String(g_lCurrentAnimations, 0));
     g_lCurrentAnimations = [];
     g_sPose = "";
